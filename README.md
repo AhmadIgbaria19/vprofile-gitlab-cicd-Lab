@@ -126,7 +126,7 @@ Main tasks:
 # Screenshots
 
 ## GitLab Pipeline
-![Pipeline](screenshots/pipeline.png)
+![Pipeline](screenshots/pipelines.png)
 
 ## Security Scan Results
 ![Security Scan](screenshots/security.png)
